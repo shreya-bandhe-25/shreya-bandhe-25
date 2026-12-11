@@ -1,3 +1,4 @@
+![logo](https://github.com/shreya-bandhe-25/shreya-bandhe-25/blob/main/Banner.png)
 <h1 align="center">Hi 👋, I'm Shreya Bandhe</h1>
 <h3 align="center">Aspiring Data Analyst | Business Analytics & IT | Data Visualization | Business Intelligence</h3>
 
